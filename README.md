@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" alt="Clap Launcher Banner" width="100%">
+</p>
 # Clap Launcher
 
 **Double-clap file launcher using real-time microphone input**
